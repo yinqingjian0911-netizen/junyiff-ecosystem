@@ -162,16 +162,16 @@
 
     <section id="view-pyramid">
       <div class="section-head">
-        <h2>四层金字塔服务生态：从标准化底座到顶层资本出海</h2>
-        <p>点击任意产品卡片，可查看完整细项、适用对象、核心交付物与合作模式</p>
+        <h2 data-edit="sec-pyr-t">四层金字塔服务生态：从标准化底座到顶层资本出海</h2>
+        <p data-edit="sec-pyr-d">点击任意产品卡片，可查看完整细项、适用对象、核心交付物与合作模式</p>
       </div>
       <div id="pyramid-container"></div>
     </section>
 
     <section id="view-lifecycle" class="hidden">
       <div class="section-head">
-        <h2>企业成长五阶段 · 精准产品匹配</h2>
-        <p>选择企业当前所处阶段，一目了然查看核心痛点、推荐产品组合与预期价值</p>
+        <h2 data-edit="sec-life-t">企业成长五阶段 · 精准产品匹配</h2>
+        <p data-edit="sec-life-d">选择企业当前所处阶段，一目了然查看核心痛点、推荐产品组合与预期价值</p>
       </div>
       <div id="stage-pills" class="pills"></div>
       <div id="stage-detail" class="stage-panel"></div>
@@ -180,8 +180,8 @@
     <section id="view-catalog" class="hidden">
       <div class="search-bar">
         <div class="section-head" style="margin-bottom:0;">
-          <h2>全量产品矩阵检索</h2>
-          <p>支持按板块筛选或关键词检索（如：数字货运、烟草证、稽查应对、资金池、家族办公室、信用修复）</p>
+          <h2 data-edit="sec-cat-t">全量产品矩阵检索</h2>
+          <p data-edit="sec-cat-d">支持按板块筛选或关键词检索（如：数字货运、烟草证、稽查应对、资金池、家族办公室、信用修复）</p>
         </div>
         <input id="search-input" class="search-input" type="text" placeholder="搜索产品名称、资质或细项..." />
       </div>
@@ -281,6 +281,7 @@
 
     let activeTab = 'pyramid', activeStage = 'startup', activeCategory = 'all', searchQuery = '', editMode = false;
     const STORAGE_KEY = 'junyiff_products_v1';
+    const TIERS_STORAGE_KEY = 'junyiff_tiers_v1';
     const TEXT_STORAGE_KEY = 'junyiff_texts_v1';
 
     // Load saved edits if any
@@ -291,6 +292,14 @@
         if (Array.isArray(parsed) && parsed.length) {
           PRODUCTS.length = 0;
           PRODUCTS.push(...parsed);
+        }
+      }
+      const savedTiers = localStorage.getItem(TIERS_STORAGE_KEY);
+      if (savedTiers) {
+        const parsedTiers = JSON.parse(savedTiers);
+        if (Array.isArray(parsedTiers) && parsedTiers.length === TIERS.length) {
+          TIERS.length = 0;
+          TIERS.push(...parsedTiers);
         }
       }
       const savedTexts = localStorage.getItem(TEXT_STORAGE_KEY);
@@ -305,6 +314,10 @@
 
     function saveLocal() {
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(PRODUCTS)); } catch (e) {}
+    }
+
+    function saveTiers() {
+      try { localStorage.setItem(TIERS_STORAGE_KEY, JSON.stringify(TIERS)); } catch (e) {}
     }
 
     function saveTexts() {
@@ -391,18 +404,30 @@
     }
 
     function renderPyramid() {
-      document.getElementById('pyramid-container').innerHTML = TIERS.map(t => `
+      document.getElementById('pyramid-container').innerHTML = TIERS.map((t, idx) => `
         <div class="tier-box ${t.cls}">
           <div class="tier-head">
             <div>
-              <div style="font-size:12px;color:var(--gold);font-weight:600;">${t.badge}</div>
-              <div style="font-size:17px;font-weight:700;margin-top:2px;">${t.title}</div>
+              <div class="${editMode ? 'is-editable' : ''}" ${editMode ? 'contenteditable="true"' : ''} data-tier-idx="${idx}" data-tier-field="badge" style="font-size:12px;color:var(--gold);font-weight:600;">${t.badge}</div>
+              <div class="${editMode ? 'is-editable' : ''}" ${editMode ? 'contenteditable="true"' : ''} data-tier-idx="${idx}" data-tier-field="title" style="font-size:17px;font-weight:700;margin-top:2px;">${t.title}</div>
             </div>
-            <div style="font-size:12px;color:var(--muted);">${t.subtitle}</div>
+            <div class="${editMode ? 'is-editable' : ''}" ${editMode ? 'contenteditable="true"' : ''} data-tier-idx="${idx}" data-tier-field="subtitle" style="font-size:12px;color:var(--muted);">${t.subtitle}</div>
           </div>
           <div class="grid">${PRODUCTS.filter(p => p.tier === t.id).map(cardHTML).join('')}</div>
         </div>
       `).join('');
+      if (editMode) {
+        document.querySelectorAll('[data-tier-idx]').forEach(el => {
+          el.addEventListener('input', () => {
+            const i = Number(el.dataset.tierIdx);
+            const f = el.dataset.tierField;
+            if (TIERS[i]) {
+              TIERS[i][f] = el.textContent;
+              saveTiers();
+            }
+          });
+        });
+      }
       bindDragEvents();
     }
 
@@ -565,6 +590,7 @@
     document.getElementById('btn-reset-data').addEventListener('click', () => {
       if (confirm('确定恢复到初始默认内容吗？（会清除本地暂存的修改）')) {
         localStorage.removeItem(STORAGE_KEY);
+        localStorage.removeItem(TIERS_STORAGE_KEY);
         localStorage.removeItem(TEXT_STORAGE_KEY);
         location.reload();
       }
@@ -574,8 +600,10 @@
       setEditMode(false);
       document.getElementById('detail-modal').classList.add('hidden');
       const rawHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const newTiersLiteral = 'const TIERS = ' + JSON.stringify(TIERS, null, 2) + ';';
       const newProductsLiteral = 'const PRODUCTS = ' + JSON.stringify(PRODUCTS, null, 2) + ';';
-      const updatedHtml = rawHtml.replace(/const PRODUCTS = \[[\s\S]*?\];/, newProductsLiteral);
+      let updatedHtml = rawHtml.replace(/const TIERS = \[[\s\S]*?\];/, newTiersLiteral);
+      updatedHtml = updatedHtml.replace(/const PRODUCTS = \[[\s\S]*?\];/, newProductsLiteral);
       const blob = new Blob([updatedHtml], { type: 'text/html;charset=utf-8' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
