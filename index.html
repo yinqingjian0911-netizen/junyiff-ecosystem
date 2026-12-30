@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>君宜财税集团 · 君宜福方企业 · 全生命周期产品生态</title>
+  <meta name="description" content="始创于2011 · 方案+落地：覆盖基础企服与资质、灵工分账与税务体检、股权税筹与IPO辅导、出海架构与家族办公室的全生命周期企业服务生态。" />
+  <meta itemprop="name" content="君宜财税集团 · 全生命周期产品生态" />
+  <meta itemprop="description" content="从基础企服到境内外IPO与全球化出海，13大业务支柱一站式闭环。" />
+  <meta itemprop="image" content="./君宜福方_产品生态封面.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="君宜财税集团 · 全生命周期产品生态" />
+  <meta property="og:description" content="始创于2011 · 方案+落地：覆盖基础企服资质、平台工具、顶层股权税筹、IPO并购及出海家族配置。" />
+  <meta property="og:image" content="./君宜福方_产品生态封面.jpg" />
+  <style>
+    :root {
+      --bg: #0b1915;
+      --surface: #11241e;
+      --surface-2: #173028;
+      --border: rgba(212, 175, 55, 0.24);
+      --border-soft: rgba(255, 255, 255, 0.08);
+      --text: #f6f4ef;
+      --muted: #a9b8b2;
+      --gold: #e5a93c;
+      --gold-soft: rgba(229, 169, 60, 0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: radial-gradient(circle at top right, #16332a 0%, var(--bg) 55%);
+      color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1260px; margin: 0 auto; padding: 28px 20px 48px; }
+    .hero {
+      background: linear-gradient(135deg, rgba(23, 48, 40, 0.96), rgba(13, 30, 25, 0.98));
+      border: 1px solid var(--border); border-radius: 20px; padding: 30px; margin-bottom: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    .hero-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: center; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px; padding: 5px 14px; border-radius: 999px;
+      background: var(--gold-soft); border: 1px solid var(--border);
+      color: var(--gold); font-size: 12px; font-weight: 600; margin-bottom: 12px;
+    }
+    h1 { font-size: 28px; font-weight: 700; letter-spacing: 0.4px; margin-bottom: 10px; }
+    .hero-desc { color: var(--muted); font-size: 14px; max-width: 680px; }
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; min-width: 280px; }
+    .stat { background: rgba(11, 25, 21, 0.65); border: 1px solid var(--border-soft); border-radius: 12px; padding: 12px 16px; text-align: center; }
+    .stat-num { font-size: 19px; font-weight: 700; color: var(--gold); }
+    .stat-lbl { font-size: 12px; color: var(--muted); }
+    .tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--border-soft); }
+    .tab-btn {
+      padding: 9px 18px; border-radius: 10px; font-size: 13px; font-weight: 600; cursor: pointer;
+      border: 1px solid var(--border-soft); background: rgba(11, 25, 21, 0.6); color: var(--muted); transition: all 0.2s;
+    }
+    .tab-btn.active { background: var(--gold); color: #16140f; border-color: var(--gold); }
+    .section-head { margin-bottom: 16px; }
+    .section-head h2 { font-size: 19px; font-weight: 700; margin-bottom: 4px; }
+    .section-head p { font-size: 13px; color: var(--muted); }
+    .tier-box { background: var(--surface); border: 1px solid var(--border-soft); border-left: 4px solid var(--gold); border-radius: 16px; padding: 20px; margin-bottom: 18px; }
+    .tier-box.t3 { border-left-color: #38bdf8; }
+    .tier-box.t2 { border-left-color: #2dd4bf; }
+    .tier-box.t1 { border-left-color: #a78bfa; }
+    .tier-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
+    .card {
+      background: var(--surface-2); border: 1px solid var(--border-soft); border-radius: 12px; padding: 15px;
+      cursor: pointer; transition: all 0.2s; display: flex; flex-direction: column; justify-content: space-between;
+      gap: 10px; text-align: left; color: inherit;
+    }
+    .card:hover { border-color: var(--gold); transform: translateY(-2px); }
+    .card-top { display: flex; justify-content: space-between; align-items: center; }
+    .card-tag { font-size: 11px; font-weight: 600; color: var(--gold); background: var(--gold-soft); padding: 2px 8px; border-radius: 6px; }
+    .card-more { font-size: 12px; color: var(--muted); }
+    .card h4 { font-size: 15px; font-weight: 700; margin: 6px 0 4px; }
+    .card p { font-size: 12px; color: var(--muted); }
+    .card-foot { font-size: 12px; color: var(--muted); padding-top: 8px; border-top: 1px solid var(--border-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .pill { padding: 8px 14px; border-radius: 10px; font-size: 12px; font-weight: 600; cursor: pointer; border: 1px solid var(--border-soft); background: var(--surface); color: var(--muted); }
+    .pill.active { background: var(--gold); color: #16140f; border-color: var(--gold); }
+    .stage-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
+    .stage-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 14px 0 20px; }
+    .info-box { background: rgba(11, 25, 21, 0.55); border: 1px solid var(--border-soft); border-radius: 12px; padding: 14px; }
+    .info-box .lbl { font-size: 12px; color: var(--gold); font-weight: 600; margin-bottom: 4px; }
+    .search-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .search-input { background: var(--surface); border: 1px solid var(--border); color: var(--text); border-radius: 10px; padding: 9px 14px; font-size: 13px; width: 300px; max-width: 100%; }
+    .search-input:focus { outline: none; border-color: var(--gold); }
+    .hidden { display: none !important; }
+    .footer { margin-top: 28px; padding: 20px; border-radius: 16px; background: var(--surface); border: 1px solid var(--border-soft); }
+    .values { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 14px; text-align: center; }
+    .val-item { background: rgba(11, 25, 21, 0.6); border: 1px solid var(--border-soft); border-radius: 12px; padding: 12px; }
+    .val-item strong { display: block; color: var(--gold); font-size: 14px; }
+    .val-item span { font-size: 12px; color: var(--muted); }
+    .foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding-top: 12px; border-top: 1px solid var(--border-soft); font-size: 12px; color: var(--muted); }
+    .modal-bg { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.75); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 99; }
+    .modal { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; max-width: 600px; width: 100%; padding: 24px; max-height: 88vh; overflow-y: auto; }
+    .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-soft); margin-bottom: 14px; }
+    .close-btn { background: var(--surface-2); border: 1px solid var(--border-soft); color: var(--muted); border-radius: 8px; padding: 5px 12px; font-size: 12px; cursor: pointer; }
+    .modal-sec { background: rgba(11, 25, 21, 0.55); border: 1px solid var(--border-soft); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+    .modal-sec .lbl { font-size: 12px; color: var(--gold); font-weight: 600; margin-bottom: 4px; }
+    .modal-sec ul { padding-left: 18px; font-size: 13px; }
+    .modal-sec p { font-size: 13px; }
+    .modal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 640px) { .modal-grid { grid-template-columns: 1fr; } }
+    @media print {
+      body { background: #fff; color: #111; }
+      .tabs, .pills, .search-bar, .card-more, .no-print { display: none !important; }
+      .card, .hero, .tier-box, .footer { border-color: #ccc; background: #fff; color: #111; break-inside: avoid; }
+      .card p, .card-foot, .hero-desc, .val-item span { color: #444; }
+    }
+    .edit-form label { display: block; font-size: 12px; color: var(--gold); font-weight: 600; margin: 10px 0 4px; }
+    .is-editable { outline: 1px dashed rgba(229, 169, 60, 0.65); outline-offset: 3px; border-radius: 4px; cursor: text; }
+    .is-editable:focus { outline: 2px solid var(--gold); background: rgba(229, 169, 60, 0.08); }
+    .card.drag-ready { cursor: grab; border-style: dashed; border-color: rgba(229, 169, 60, 0.45); }
+    .card.dragging { opacity: 0.45; transform: scale(0.98); }
+    .card.drag-over { border-color: var(--gold) !important; box-shadow: 0 0 0 2px rgba(229, 169, 60, 0.45); }
+    .edit-form input, .edit-form select, .edit-form textarea {
+      width: 100%; background: rgba(11, 25, 21, 0.75); border: 1px solid var(--border);
+      color: var(--text); border-radius: 8px; padding: 8px 10px; font-size: 13px; font-family: inherit;
+    }
+    .edit-form textarea { min-height: 68px; resize: vertical; }
+    .btn-primary {
+      background: var(--gold); color: #16140f; border: none; border-radius: 8px;
+      padding: 8px 16px; font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .btn-ghost {
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border-soft);
+      border-radius: 8px; padding: 8px 14px; font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.16); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.35);
+      border-radius: 8px; padding: 8px 14px; font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="badge" data-edit="hero-badge">君宜财税集团 · 君宜福方企业 JUNYIFF · 始创于 2011 · 方案 + 落地</div>
+          <h1 data-edit="hero-title">企业全生命周期产品生态全景</h1>
+          <p class="hero-desc" data-edit="hero-desc">
+            打通「基础企服与资质底座 → 平台资源与合规结算工具 → 顶层股权税筹与特色咨询 → 境内外资本运作与全球化家族配置」四层生态，让企业从初创到出海上市一站式闭环。
+          </p>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="stat-num" data-edit="s1-n">13+ 年</div><div class="stat-lbl" data-edit="s1-l">财税与战略咨询积淀</div></div>
+          <div class="stat"><div class="stat-num" data-edit="s2-n">15+ / 5国</div><div class="stat-lbl" data-edit="s2-l">国内分支与全球布局</div></div>
+          <div class="stat"><div class="stat-num" data-edit="s3-n">1000+</div><div class="stat-lbl" data-edit="s3-l">规上企业服务经验</div></div>
+          <div class="stat"><div class="stat-num" data-edit="s4-n">100+</div><div class="stat-lbl" data-edit="s4-l">高净值家族服务</div></div>
+        </div>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="pyramid">四层生态金字塔（高低端全景）</button>
+        <button class="tab-btn" data-tab="lifecycle">按企业成长阶段匹配</button>
+        <button class="tab-btn" data-tab="catalog">全产品目录与检索</button>
+      </div>
+    </header>
+
+    <section id="view-pyramid">
+      <div class="section-head">
+        <h2>四层金字塔服务生态：从标准化底座到顶层资本出海</h2>
+        <p>点击任意产品卡片，可查看完整细项、适用对象、核心交付物与合作模式</p>
+      </div>
+      <div id="pyramid-container"></div>
+    </section>
+
+    <section id="view-lifecycle" class="hidden">
+      <div class="section-head">
+        <h2>企业成长五阶段 · 精准产品匹配</h2>
+        <p>选择企业当前所处阶段，一目了然查看核心痛点、推荐产品组合与预期价值</p>
+      </div>
+      <div id="stage-pills" class="pills"></div>
+      <div id="stage-detail" class="stage-panel"></div>
+    </section>
+
+    <section id="view-catalog" class="hidden">
+      <div class="search-bar">
+        <div class="section-head" style="margin-bottom:0;">
+          <h2>全量产品矩阵检索</h2>
+          <p>支持按板块筛选或关键词检索（如：数字货运、烟草证、稽查应对、资金池、家族办公室、信用修复）</p>
+        </div>
+        <input id="search-input" class="search-input" type="text" placeholder="搜索产品名称、资质或细项..." />
+      </div>
+      <div id="category-filters" class="pills"></div>
+      <div id="catalog-grid" class="grid"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="values">
+        <div class="val-item"><strong data-edit="v1-t">专业合规</strong><span data-edit="v1-d">严格遵循法律法规</span></div>
+        <div class="val-item"><strong data-edit="v2-t">高效赋能</strong><span data-edit="v2-d">一站式企业服务</span></div>
+        <div class="val-item"><strong data-edit="v3-t">资源整合</strong><span data-edit="v3-d">链接优质生态资源</span></div>
+        <div class="val-item"><strong data-edit="v4-t">价值创造</strong><span data-edit="v4-d">助力企业持续增长</span></div>
+      </div>
+      <div class="foot-bottom">
+        <div data-edit="foot-left"><strong style="color:var(--text);">君宜财税集团 · 君宜福方企业 JUNYIFF</strong> · 福方环球咨询 · 君宜福方咨询</div>
+        <div>
+          <span data-edit="foot-right">香港 · 深圳 · 上海 · 海南 · 天津 · 青岛 · 海外五大办事处</span>
+          <button id="toggle-edit-btn" class="no-print" style="margin-left:12px;background:none;border:none;color:var(--muted);font-size:11px;cursor:pointer;opacity:0.55;">⚙ 管理/编辑</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Admin Bar (Hidden by default) -->
+    <div id="admin-bar" class="hidden no-print" style="position:fixed;bottom:16px;right:16px;z-index:90;background:var(--surface);border:1px solid var(--gold);border-radius:14px;padding:12px 16px;box-shadow:0 16px 40px rgba(0,0,0,0.5);display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+      <span style="font-size:12px;color:var(--gold);font-weight:700;">编辑模式已开启</span>
+      <button id="btn-add-product" class="btn-primary">+ 新增产品</button>
+      <button id="btn-export-html" class="btn-ghost">导出新版 HTML（发客户用）</button>
+      <button id="btn-reset-data" class="btn-danger">恢复默认</button>
+      <button id="btn-exit-edit" class="btn-ghost">退出编辑</button>
+    </div>
+  </div>
+
+  <div id="detail-modal" class="modal-bg hidden">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <span id="modal-badge" class="card-tag"></span>
+          <h3 id="modal-title" style="font-size:18px;margin-top:8px;"></h3>
+        </div>
+        <button id="modal-close" class="close-btn">关闭</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    const TIERS = [
+      { id: 'tier-4', cls: '', badge: '第四层 · 顶层战略 / 资本上市 / 跨境全球化（高端定制）', title: '资本运作、出海架构、跨境资金与家族资产配置', subtitle: '助力高成长及成熟期企业打通境内外资本市场、全球架构、跨境资金池与家族传承' },
+      { id: 'tier-3', cls: 't3', badge: '第三层 · 深度治理 / 特色风控 / 资源对接（中高端顾问）', title: '国内咨询（股权/财务/共享CFO）、稽查电商专项与生态资源', subtitle: '重塑企业治理与内控体系、化解税务稽查危机并链接产业园区与资本人脉' },
+      { id: 'tier-2', cls: 't2', badge: '第二层 · 平台资源 / 合规工具 / 结算闭环（中频刚需）', title: 'AI体检、核定园区、灵工代开、智能分账及货运/租赁平台', subtitle: '解决无票支出、灵活用工、多方分账二清风险、设备租赁/私车公用/数字货运结算痛点' },
+      { id: 'tier-1', cls: 't1', badge: '第一层 · 高频入口 / 标准化底座（普惠全覆盖）', title: '工商财务、日常税务与信用修复、全行业资质、科技与政策补贴', subtitle: '覆盖公司注册记账、乱账梳理、30+行业许可证、知产高企专精特新及研发后补助' }
+    ];
+
+    const CATEGORIES = [
+      { id: 'all', name: '全部板块' },
+      { id: 'base', name: '基础企服与资质科技' },
+      { id: 'tools', name: '平台资源与合规工具' },
+      { id: 'consulting', name: '国内咨询与特色服务' },
+      { id: 'capital', name: '资本运作与 IPO' },
+      { id: 'global', name: '出海 / 跨境资金 / 资产配置' }
+    ];
+
+    const PRODUCTS = [
+      { id: 'ipo-overseas', tier: 'tier-4', cat: 'capital', name: '境外上市辅导（港股 / 纳斯达克）', tag: '资本跃升', summary: 'VIE/红筹架构重组、中英文 BP、境内外中介协调与上市前资源对接', audience: '拟赴香港或美国纳斯达克上市的高成长企业', pain: '缺乏境外资本运作经验、境内架构不符合国际证券监管要求', deliverables: ['上市可行性论证报告', '境内外组织/业务/财务重组方案', '中英文商业计划书(BP)及估值模型', '境内外中介协同与上市前可转债/美股资源对接'], cycle: '按上市筹备周期（1-3年）', pricing: '50万/年上市顾问费 + 股权/融资成功奖励（一企一策）' },
+      { id: 'ipo-domestic', tier: 'tier-4', cat: 'capital', name: '境内上市辅导（主推北交所 / 主板）', tag: '资本跃升', summary: '企业上市顾问、股份制改造、上市前财税整改与中介机构协同', audience: '专精特新及拟冲击北交所/境内 IPO 的实体企业', pain: '历史账务不规范、个人卡流水、成本核算不达标导致审核受阻', deliverables: ['企业上市顾问全程陪跑与股改大纲', '前期乱账与资金流合规整改', '标准生产成本与绩效考核方案', '券商/会所/律所协同对接'], cycle: '按 IPO 辅导期', pricing: '50万/年上市顾问费 + 股权/上市成功奖励（一企一策）' },
+      { id: 'ma-financing', tier: 'tier-4', cat: 'capital', name: '企业咨询全案 / 收并购与投融资对接', tag: '资本与标的', summary: '并购标的、上市公司资源、尽职调查、BP 与财务模型及资方路演', audience: '有股权融资、收并购重组或上市公司资源对接需求的中大型企业', pain: '融资逻辑不清、估值缺乏支撑、找不到匹配并购标的或产业资方', deliverables: ['财务/法律/商业专项尽职调查报告', '商业计划书(BP)与 FM 财务模型', '并购标的匹配与交易方案设计', '上市公司资源及基金/银行资方路演对接'], cycle: '3-12 个月', pricing: '全案 80万/年起或股权合作；专项按项目定制' },
+      { id: 'odi-fdi', tier: 'tier-4', cat: 'global', name: '出海咨询与跨境架构（ODI / FDI）', tag: '出海顶层', summary: '跨境架构设计、业务流程设计、ODI/FDI 投资备案（100万-8000万美金）', audience: '出海设厂、设立海外研发/销售中心或外商来华投资的实体企业', pain: '境内资金无法合法出境、发改委与商务部审批材料专业门槛高', deliverables: ['商务部 + 发改委 ODI/FDI 备案证书', '跨境顶层架构与贸易业务流程设计', '境外项目说明书与审计前置合规辅导'], cycle: '加急 45-55 工作日；普通 65-90 工作日', pricing: 'ODI 4万-15万起；跨境架构按复杂度定制' },
+      { id: 'overseas-corp', tier: 'tier-4', cat: 'global', name: '境外公司注册与离岸托管', tag: '全球主体', summary: '香港、新加坡、开曼/BVI 群岛注册、秘书服务、董事委派、文件托管与注销清算', audience: '跨境电商、国际贸易、境外投融资与搭建海外持股平台的企业', pain: '不知如何选择注册地、缺少当地董事秘书及离岸合规维护能力', deliverables: ['香港/新加坡/开曼/BVI 全套注册文件及印章', '法定秘书服务、当地董事委派与文件托管', '境外准入资质与经营许可办理', 'CPA 核证、海牙/国际公证及公司注销清算'], cycle: '香港 1-10 工作日；新加坡 1-8 周；开曼/BVI 2-4 周', pricing: '按地区与注册资本标准化市场报价' },
+      { id: 'cross-border-tax', tier: 'tier-4', cat: 'global', name: '跨境财税与海外做账审计', tag: '跨境合规', summary: '公司年审、香港/新加坡做账审计、跨境财税代理、跨境税务筹划与合规', audience: '已设立境外公司、需维持良好存续与合规报税审计的跨境企业', pain: '境外公司未规范做账审计面临罚款冻结、不知如何合规做跨境税务筹划', deliverables: ['香港/新加坡/开曼/BVI 年度年审及经实申报', '一般贸易/电商无保留意见审计报告', '新加坡 XBRL 报告与消费税 GST 申报', '跨境税务筹划与常年跨境财税咨询'], cycle: '按年审及财年周期办理', pricing: '按地区与营业额/流水笔数分档透明报价' },
+      { id: 'cross-border-funds', tier: 'tier-4', cat: 'global', name: '跨境资金、银行开户与贸易金融', tag: '跨境资金', summary: '公司/个人开户、外汇登记、境外资金池、跨境贸易支付、贷款、信用证与国际保函', audience: '有海外开户、多币种资金调度、汇率风控及国际贸易融资需求的企业与个人', pain: '海外银行开户频繁被拒、跨境资金归集难、大宗跨境贸易缺乏信用证与保函工具', deliverables: ['香港/新加坡/美国/瑞士/澳门个人及企业银行开户', '协助外汇登记、资金合规监管与汇率风险管理', '境外资金池搭建、资金归集与调度方案', '跨境贷款申请、信用证及国际保函办理'], cycle: '赴港开户 1-5 天；远程见证 2-8 周', pricing: '开户标准化报价；资金池与贸易融资按项目定制' },
+      { id: 'asset-allocation', tier: 'tier-4', cat: 'global', name: '全球资产配置与家族办公室', tag: '家族传承', summary: '身份规划、境外房产/保险/信托/基金/债券、境外知识产权与家族办公室', audience: '高净值企业家、上市公司实控人及出海家族', deliverables: ['全球身份规划与跨境资产配置蓝图', '境外家族信托搭建与家族办公室运营', '境外房产、保险、基金及债券合规配置', '境外知识产权全球布局与财富跨境传承'], pain: '单一市场资产风险集中、家族二代接班与跨境财富传承缺乏顶层隔离', cycle: '私人订制周期', pricing: '私人订制 / 家族办公室专项顾问' },
+      { id: 'equity-design', tier: 'tier-3', cat: 'consulting', name: '股权顶层设计与股权激励', tag: '治理与激励', summary: '境内五级间接架构、控制权设计、合伙人机制、股权激励与股权节税', audience: '多股东创业公司、家族企业及拟融资扩张的中大型企业', pain: '股权分配平均埋下隐患、核心高管留不住、分红/转让税负极高', deliverables: ['股权顶层架构设计图（含境内/境外）', '公司控制权与表决权机制方案', '员工/高管股权激励方案与协议', '股权架构注意事项备忘录与落地指导'], cycle: '1-3 个月', pricing: '10万元起（按主体数量与复杂度报价）' },
+      { id: 'finance-cfo', tier: 'tier-3', cat: 'consulting', name: '财务体系建设与共享财务总监', tag: '体系与陪跑', summary: '财务体系/全面预算(DSTE)/内控建设、共享 CFO、老板/企业常年顾问与实战内训', audience: '中小微企业（3-8万/年）及中大型成长企业（10万起）', pain: '账算不清、公私混用、缺乏专职 CFO 把关、各部门预算与绩效失控', deliverables: ['共享财务总监（老板顾问 1.2万/年；企业常年 3-8万/年）', '财务组织架构、全面预算与三道防线内控体系', '资金安全管理方案与“一企一策”财税内训'], cycle: '常年陪跑 / 3-6 个月驻场', pricing: '顾问 1.2万-8万/年；专项体系建设 10万起；内训 1.2万起/场' },
+      { id: 'tax-audit-defense', tier: 'tier-3', cat: 'consulting', name: '税务合规计划、稽查应对与行业税筹', tag: '危机化解', summary: '税务稽查应对、税务合规计划与七大行业专项税筹解决方案', audience: '综合税负过高、面临税务协查/稽查或存在大额特殊交易的企业', pain: '突发税务稽查不知如何举证应对、股权转让/大额居间/减持税负极高', deliverables: ['税务稽查应对策略与危机化解辅导', '全税种（增值税/企税/个税）合规筹划计划', '七大行业专项方案（股权转让/大额居间/建筑/医械/大宗贸易/再生资源/限售股减持）'], cycle: '1-3 个月 / 应急响应', pricing: '10万元起 + 节税效果分成（一企一策）' },
+      { id: 'ecommerce-compliance', tier: 'tier-3', cat: 'consulting', name: '国内电商 & 跨境电商合规专项', tag: '特色服务', summary: '国内多平台电商与跨境电商独立站/平台仓全链条财税合规方案', audience: '淘宝/天猫/抖音/快手国内电商及 TikTok/亚马逊等跨境电商卖家', pain: '多店铺流水复杂、刷单/推广无票支出大、跨境回款与海外仓税务不合规', deliverables: ['国内电商四流合规与账务重构方案', '跨境电商主体架构、回款路径与合规报税方案', '电商智能分账与成本归集落地'], cycle: '1-2 个月', pricing: '一企一策定制报价' },
+      { id: 'resource-matching', tier: 'tier-3', cat: 'consulting', name: '生态资源对接（考察 / 园区 / 政企 / 资本）', tag: '生态赋能', summary: '海内外商务考察、园区对接、经济贡献奖励、业务/服务/融资/人脉对接', audience: '寻求业务拓展、园区财政返还、投融资及出海考察的企业家', pain: '缺乏优质园区政策信息、上下游业务与产业资本对接渠道有限', deliverables: ['海内外商务考察行程安排', '全国税收园区及经济贡献奖励政策匹配', '上下游业务、专业服务(律所/会所)、融资及高端人脉引荐'], cycle: '按项目/生态会员', pricing: '生态会员 / 专项资源对接服务' },
+      { id: 'ai-tax-report', tier: 'tier-2', cat: 'tools', name: 'AI 税务师风险检测报告（税务体检）', tag: '高频诊断入口', summary: '38 页全维度扫描发票、进销、财务指标、虚开/隐匿风险与各税种异常', audience: '所有需要做税务自查、融资前体检或年度汇算清缴前排查的企业', pain: '金税四期下不知企业到底隐藏了多少高危预警指标', deliverables: ['38 页《AI 税务师风险检测报告》', '高/中/低三级风险量化清单（16+ 核心维度）', '专家解读与后续合规整改路径建议'], cycle: '1-5 个工作日', pricing: '标准化低门槛诊断产品' },
+      { id: 'flex-yunshanggong', tier: 'tier-2', cat: 'tools', name: '灵活用工（宜用工）& 自然人代开（云上工）', tag: '官方委托代征', summary: '多省税源地灵活用工结算 + 税务局《委托代征》自然人在线开普票+完税', audience: '有兼职/推广/外包结算需求的企业，以及自由职业者、临时外聘顾问', pain: '灵工发薪无合规成本票、个人去税局代开排队麻烦且不愿配合', deliverables: ['宜用工多省合规税源地结算通道与发票', '云上工小程序在线批量开普票（平台不过资金）', '税务局官方完税证明与用工证据链'], cycle: '快速签约 / 即时申请', pricing: '按结算流水标准化费率' },
+      { id: 'jiqunhui', tier: 'tier-2', cat: 'tools', name: '建筑劳务集群注册（集群汇）', tag: '建筑行业专享', summary: '经市监局验收的集群注册资质，打通建筑班组长/农民工四流合规闭环', audience: '建筑总包/专包公司、建筑劳务分包企业', pain: '建筑行业农民工无票支出痛点、欠薪纠纷与买票违法风险', deliverables: ['班组长/农民工线上集群注册个体户', '电子签内部承包与承揽协议', '3%/9% 建筑服务合规发票与完税凭证'], cycle: '线上快速注册与结算', pricing: '按建筑项目结算模式标准化收费' },
+      { id: 'tax-park-entities', tier: 'tier-2', cat: 'tools', name: '园区核定主体（个体户核定 / 小规模核定）', tag: '税负优化', summary: '小额双免（114w-120w 免税普票）、大额核定（450w-480w）及小规模公司核定', audience: '咨询服务、电商、居间经纪、高收入工作室等缺成本票主体', pain: '企业利润高缺成本票、个人劳务报酬税率高达 20%-40%', deliverables: ['海南/湖南/湖北/江西/河南/天津/青岛等园区主体注册', '核定征收资质与银行对公户开立', '全流程记账、开票与完税凭证归档'], cycle: '5-15 个工作日', pricing: '小额双免/大额核定年包 + 综合税负透明测算' },
+      { id: 'platform-verticals', tier: 'tier-2', cat: 'tools', name: '智能分账、数字货运、设备租赁与私车公用平台', tag: '新业态平台', summary: '宜捷算/全客智能分账系统 + 设备租赁平台 + 私车公用平台 + 数字货运平台', audience: '电商/连锁分账企业、物流货运企业、工程设备使用方及有车辆油费补贴需求企业', pain: '平台多方分账二清风险、物流货运缺进项、设备租赁及员工私车公用无合规票据', deliverables: ['宜捷算/全客持牌支付分账系统（适配数字人民币）', '数字货运平台合规运力结算与进项发票', '设备租赁平台与私车公用合规入账闭环'], cycle: '快速入驻对接', pricing: '标准化平台费率' },
+      { id: 'hr-outsourcing', tier: 'tier-2', cat: 'tools', name: '人力外包平台与组织效能咨询', tag: '人资合规', summary: '人力外包/业务外包平台（含雇主险）、实战招聘、低成本离职与薪酬绩效搭建', audience: '用工风险高、人员流动大或绩效体系缺失的成长型企业', pain: '用工劳动仲裁风险高、薪酬激励无效、降本裁员赔付压力大', deliverables: ['人力外包主协议及雇主险配套', '薪酬绩效体系方案', '低成本合规离职与招聘策略指导'], cycle: '按月外包 / 项目制', pricing: '外包按人头/比例；咨询按项目定制' },
+      { id: 'finance-base', tier: 'tier-1', cat: 'base', name: '工商注册、财务外包与乱账审计', tag: '财务底座', summary: '公司注册/变更/注销、代理记账、财务外包、经营账/合规账、研发辅助账、乱账梳理、审计/验资/评估', audience: '全国（港澳台除外）初创、中小微及需要规范历史账务的企业', pain: '注册变更繁琐、历史乱账堆积、缺少规范经营账与法定审计验资评估报告', deliverables: ['营业执照与全套印章', '小规模/一般纳税人记账、经营账与研发辅助账', '历史乱账梳理及法定审计、验资、资产评估报告'], cycle: '注册/变更 5-20 工作日', pricing: '标准化透明报价' },
+      { id: 'tax-base-credit', tier: 'tier-1', cat: 'base', name: '日常税务代办、异常处理与信用修复', tag: '税务与信用', summary: '报税服务、税务代办、发票代办、税务疑难/跑腿/异常处理、企业信用修复（官方+三方）', audience: '日常涉税代办需求企业，及存在税务异常、行政处罚或诉讼记录的企业', pain: '税务异常解锁耗时、历史行政/诉讼记录挂网影响银行贷款与招投标', deliverables: ['日常报税/发票/跑腿与税务异常解除', '信用中国/公示系统/裁判文书网处罚及诉讼修复', '企查查/天眼查/爱企查/水滴信用历史记录同步更新'], cycle: '三方约 7 天；行政 10-20 工作日；诉讼 40-60 工作日', pricing: '按业务条目标准化报价' },
+      { id: 'licenses-all', tier: 'tier-1', cat: 'base', name: '全行业行政资质与经营许可证', tag: '准入通行证', summary: '进出口权、建筑、特种行业、出版物、食品、医械、人资/劳务派遣、运输、危化品、烟草、文网文、ICP/EDI、兽药等', audience: '外贸、建筑、互联网、医疗、物流、食品及特种监管行业企业', pain: '行业准入门槛高、审批材料复杂，无证无法合法开展业务或开票', deliverables: ['对应行业官方经营许可证（有效期 2-5 年/永久）', '劳务派遣年检及医疗器械网络销售备案', '全流程网申及现场核查辅导'], cycle: '5-40 个工作日', pricing: '按具体资质类别标准化报价' },
+      { id: 'tech-grants', tier: 'tier-1', cat: 'base', name: '科技服务、知产、软件及政策补贴申报', tag: '科技与奖补', summary: '知产(商标/专利/软著)、专精特新/高企/科技领军/双软、技术合同认定、研发后补助、两化融合、智能制造资金、畅捷通软件、三体系认证', audience: '科技研发、制造业、软件开发及拟升级信息化的实体企业', pain: '错过高企与专精特新数百万级无偿奖补，缺少三体系认证与正版财务软件支撑', deliverables: ['商标/专利/软著证书及 ISO 三体系/3A 信用认证', '专精特新“小巨人”/高企/科技领军/双软认定及研发后补助申报', '技术合同认定、两化融合、智能制造转型资金对接', '畅捷通等财务软件、企业信息化与业财融合部署'], cycle: '按资质周期及国家/省市申报窗口', pricing: '标准化单件报价 / 基础辅导费 + 奖补成功比例' }
+    ];
+
+    const STAGES = [
+      { id: 'startup', name: '1. 初创期', headline: '初创期：工商财税底座 + 行业资质准入 + 股权设计', pain: '刚起步最怕“股权没分清、缺许可证无法经营、账务留隐患、品牌被抢注”。', outcome: '快速办妥公司注册、代理记账与行业资质，同时用顶层股权设计锁定控制权与合伙人利益。', productIds: ['finance-base', 'licenses-all', 'tech-grants', 'equity-design'] },
+      { id: 'incubation', name: '2. 孵化期', headline: '孵化期：AI 税务体检 + 灵工/核定/新业态平台降本', pain: '业务跑起来了，但临时用工多、无票支出大、货运/租赁/电商结算难、税负偏高。', outcome: '先用 AI 税务师扫清风险盲区，再匹配宜用工/云上工/园区核定/数字货运/私车公用等平台资源。', productIds: ['ai-tax-report', 'flex-yunshanggong', 'tax-park-entities', 'platform-verticals', 'ecommerce-compliance'] },
+      { id: 'growth', name: '3. 成长期', headline: '成长期：科技奖补 + 全面预算内控 + 信用修复与资源对接', pain: '多门店/多业务扩张导致管理失控，需要高企/专精特新资质、三体系与产业资源拿大单。', outcome: '导入共享 CFO 与全面预算内控，申报研发后补助与智能制造资金，修复信用并链接园区业务资源。', productIds: ['finance-cfo', 'tech-grants', 'tax-base-credit', 'resource-matching', 'hr-outsourcing'] },
+      { id: 'ipo', name: '4. IPO 整备期', headline: 'IPO 整备期：乱账梳理 + 稽查化解 + 投融资/上市辅导', pain: '对接北交所/港股/美股前，历史乱账、税务稽查隐患与估值融资逻辑是最大拦路虎。', outcome: '完成乱账梳理与合规账重构，化解稽查风险，输出 BP/财务模型并对接上市公司与基金资源。', productIds: ['ma-financing', 'ipo-domestic', 'ipo-overseas', 'tax-audit-defense', 'finance-base'] },
+      { id: 'global', name: '5. 出海与家族配置', headline: '出海全球化：ODI/FDI + 境外公司 + 跨境资金池 + 家族办公室', pain: '业务出海与资产国际化面临跨境架构、ODI 备案、海外开户难、贸易融资与全球税审合规。', outcome: '一站式打通境外主体、做账审计、跨境资金池、信用证保函与家族信托/身份规划。', productIds: ['odi-fdi', 'overseas-corp', 'cross-border-tax', 'cross-border-funds', 'asset-allocation'] }
+    ];
+
+    let activeTab = 'pyramid', activeStage = 'startup', activeCategory = 'all', searchQuery = '', editMode = false;
+    const STORAGE_KEY = 'junyiff_products_v1';
+    const TEXT_STORAGE_KEY = 'junyiff_texts_v1';
+
+    // Load saved edits if any
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed) && parsed.length) {
+          PRODUCTS.length = 0;
+          PRODUCTS.push(...parsed);
+        }
+      }
+      const savedTexts = localStorage.getItem(TEXT_STORAGE_KEY);
+      if (savedTexts) {
+        const tMap = JSON.parse(savedTexts);
+        Object.keys(tMap).forEach(k => {
+          const el = document.querySelector(`[data-edit="${k}"]`);
+          if (el) el.innerHTML = tMap[k];
+        });
+      }
+    } catch (e) {}
+
+    function saveLocal() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(PRODUCTS)); } catch (e) {}
+    }
+
+    function saveTexts() {
+      try {
+        const tMap = {};
+        document.querySelectorAll('[data-edit]').forEach(el => {
+          tMap[el.dataset.edit] = el.innerHTML;
+        });
+        localStorage.setItem(TEXT_STORAGE_KEY, JSON.stringify(tMap));
+      } catch (e) {}
+    }
+
+    document.querySelectorAll('[data-edit]').forEach(el => {
+      el.addEventListener('input', saveTexts);
+    });
+
+    function refreshAll() {
+      renderPyramid(); renderLifecycle(); renderCatalog();
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeTab = btn.dataset.tab;
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === activeTab));
+        document.getElementById('view-pyramid').classList.toggle('hidden', activeTab !== 'pyramid');
+        document.getElementById('view-lifecycle').classList.toggle('hidden', activeTab !== 'lifecycle');
+        document.getElementById('view-catalog').classList.toggle('hidden', activeTab !== 'catalog');
+      });
+    });
+
+    function cardHTML(p) {
+      return `
+        <button class="card ${editMode ? 'drag-ready' : ''}" data-id="${p.id}" data-tier="${p.tier}" ${editMode ? 'draggable="true"' : ''} onclick="openModal('${p.id}')">
+          <div>
+            <div class="card-top">
+              <span class="card-tag">${editMode ? '⋮⋮ ' : ''}${p.tag}</span>
+              <span class="card-more">${editMode ? '拖动排序 / 点击编辑' : '详情 →'}</span>
+            </div>
+            <h4>${p.name}</h4>
+            <p>${p.summary}</p>
+          </div>
+          <div class="card-foot">模式：${p.pricing}</div>
+        </button>
+      `;
+    }
+
+    let dragSrcId = null;
+    function bindDragEvents() {
+      if (!editMode) return;
+      document.querySelectorAll('.card[data-id]').forEach(card => {
+        card.addEventListener('dragstart', e => {
+          dragSrcId = card.dataset.id;
+          card.classList.add('dragging');
+          e.dataTransfer.effectAllowed = 'move';
+          e.dataTransfer.setData('text/plain', dragSrcId);
+        });
+        card.addEventListener('dragend', () => {
+          card.classList.remove('dragging');
+          document.querySelectorAll('.card.drag-over').forEach(c => c.classList.remove('drag-over'));
+        });
+        card.addEventListener('dragover', e => {
+          e.preventDefault();
+          e.dataTransfer.dropEffect = 'move';
+          if (card.dataset.id !== dragSrcId) card.classList.add('drag-over');
+        });
+        card.addEventListener('dragleave', () => card.classList.remove('drag-over'));
+        card.addEventListener('drop', e => {
+          e.preventDefault();
+          card.classList.remove('drag-over');
+          const targetId = card.dataset.id;
+          if (!dragSrcId || dragSrcId === targetId) return;
+          const srcIdx = PRODUCTS.findIndex(x => x.id === dragSrcId);
+          const tgtIdx = PRODUCTS.findIndex(x => x.id === targetId);
+          if (srcIdx < 0 || tgtIdx < 0) return;
+          const [moved] = PRODUCTS.splice(srcIdx, 1);
+          const newTgtIdx = PRODUCTS.findIndex(x => x.id === targetId);
+          // Match target tier if dragged across tiers in pyramid view
+          if (activeTab === 'pyramid') moved.tier = PRODUCTS[newTgtIdx].tier;
+          PRODUCTS.splice(newTgtIdx, 0, moved);
+          saveLocal();
+          refreshAll();
+        });
+      });
+    }
+
+    function renderPyramid() {
+      document.getElementById('pyramid-container').innerHTML = TIERS.map(t => `
+        <div class="tier-box ${t.cls}">
+          <div class="tier-head">
+            <div>
+              <div style="font-size:12px;color:var(--gold);font-weight:600;">${t.badge}</div>
+              <div style="font-size:17px;font-weight:700;margin-top:2px;">${t.title}</div>
+            </div>
+            <div style="font-size:12px;color:var(--muted);">${t.subtitle}</div>
+          </div>
+          <div class="grid">${PRODUCTS.filter(p => p.tier === t.id).map(cardHTML).join('')}</div>
+        </div>
+      `).join('');
+      bindDragEvents();
+    }
+
+    function renderLifecycle() {
+      document.getElementById('stage-pills').innerHTML = STAGES.map(s => `<button class="pill ${s.id === activeStage ? 'active' : ''}" onclick="selectStage('${s.id}')">${s.name}</button>`).join('');
+      const st = STAGES.find(s => s.id === activeStage);
+      const items = st.productIds.map(id => PRODUCTS.find(p => p.id === id)).filter(Boolean);
+      document.getElementById('stage-detail').innerHTML = `
+        <h3 style="font-size:18px;color:var(--gold);margin-bottom:4px;">${st.headline}</h3>
+        <div class="stage-cards">
+          <div class="info-box"><div class="lbl">核心痛点</div><p style="font-size:13px;">${st.pain}</p></div>
+          <div class="info-box"><div class="lbl">生态交付价值</div><p style="font-size:13px;">${st.outcome}</p></div>
+        </div>
+        <div style="font-size:12px;color:var(--muted);margin-bottom:10px;font-weight:600;">该阶段推荐产品组合（点击卡片看详情）</div>
+        <div class="grid">${items.map(cardHTML).join('')}</div>
+      `;
+    }
+
+    function selectStage(id) { activeStage = id; renderLifecycle(); }
+
+    function renderCatalog() {
+      document.getElementById('category-filters').innerHTML = CATEGORIES.map(c => `<button class="pill ${c.id === activeCategory ? 'active' : ''}" onclick="selectCategory('${c.id}')">${c.name}</button>`).join('');
+      const q = searchQuery.trim().toLowerCase();
+      const list = PRODUCTS.filter(p => (activeCategory === 'all' || p.cat === activeCategory) && (!q || [p.name, p.tag, p.summary, p.pain, p.audience, ...p.deliverables].join(' ').toLowerCase().includes(q)));
+      document.getElementById('catalog-grid').innerHTML = list.length ? list.map(cardHTML).join('') : '<div style="grid-column:1/-1;text-align:center;padding:40px;color:var(--muted);font-size:13px;">未找到匹配产品，请更换关键词。</div>';
+      bindDragEvents();
+    }
+
+    function selectCategory(id) { activeCategory = id; renderCatalog(); }
+    document.getElementById('search-input').addEventListener('input', e => { searchQuery = e.target.value; renderCatalog(); });
+
+    function openModal(id) {
+      const p = PRODUCTS.find(x => x.id === id);
+      if (!p) return;
+      document.getElementById('modal-badge').textContent = p.tag;
+      document.getElementById('modal-title').textContent = p.name;
+      if (!editMode) {
+        document.getElementById('modal-body').innerHTML = `
+          <div class="modal-sec"><div class="lbl">适用对象</div><p>${p.audience}</p></div>
+          <div class="modal-sec"><div class="lbl">解决的核心痛点</div><p>${p.pain}</p></div>
+          <div class="modal-sec"><div class="lbl">核心交付物</div><ul>${p.deliverables.map(d => `<li>${d}</li>`).join('')}</ul></div>
+          <div class="modal-grid">
+            <div class="modal-sec"><div class="lbl">参考周期</div><p>${p.cycle}</p></div>
+            <div class="modal-sec"><div class="lbl">合作 / 收费模式</div><p style="color:var(--gold);font-weight:600;">${p.pricing}</p></div>
+          </div>
+        `;
+      } else {
+        openEditForm(p);
+      }
+      document.getElementById('detail-modal').classList.remove('hidden');
+    }
+
+    function openEditForm(p, isNew = false) {
+      document.getElementById('modal-badge').textContent = isNew ? '新增产品' : '编辑产品';
+      document.getElementById('modal-title').textContent = isNew ? '添加新业务产品' : p.name;
+      document.getElementById('modal-body').innerHTML = `
+        <form id="edit-product-form" class="edit-form">
+          <div class="modal-grid">
+            <div>
+              <label>所属金字塔层级</label>
+              <select name="tier">
+                <option value="tier-4" ${p.tier === 'tier-4' ? 'selected' : ''}>第四层（高端：资本/出海/配置）</option>
+                <option value="tier-3" ${p.tier === 'tier-3' ? 'selected' : ''}>第三层（中高端：咨询/特色/资源）</option>
+                <option value="tier-2" ${p.tier === 'tier-2' ? 'selected' : ''}>第二层（中频：平台/工具/结算）</option>
+                <option value="tier-1" ${p.tier === 'tier-1' ? 'selected' : ''}>第一层（底座：工商/资质/科技）</option>
+              </select>
+            </div>
+            <div>
+              <label>所属检索分类</label>
+              <select name="cat">
+                <option value="base" ${p.cat === 'base' ? 'selected' : ''}>基础企服与资质科技</option>
+                <option value="tools" ${p.cat === 'tools' ? 'selected' : ''}>平台资源与合规工具</option>
+                <option value="consulting" ${p.cat === 'consulting' ? 'selected' : ''}>国内咨询与特色服务</option>
+                <option value="capital" ${p.cat === 'capital' ? 'selected' : ''}>资本运作与 IPO</option>
+                <option value="global" ${p.cat === 'global' ? 'selected' : ''}>出海 / 跨境资金 / 资产配置</option>
+              </select>
+            </div>
+          </div>
+          <div class="modal-grid">
+            <div><label>产品名称</label><input name="name" value="${p.name.replace(/"/g, '&quot;')}" required /></div>
+            <div><label>角标标签（如：资本跃升）</label><input name="tag" value="${p.tag.replace(/"/g, '&quot;')}" required /></div>
+          </div>
+          <label>一句话简介（卡片展示）</label>
+          <input name="summary" value="${p.summary.replace(/"/g, '&quot;')}" required />
+          <label>适用对象</label>
+          <input name="audience" value="${p.audience.replace(/"/g, '&quot;')}" />
+          <label>解决的核心痛点</label>
+          <textarea name="pain">${p.pain}</textarea>
+          <label>核心交付物（每行一条）</label>
+          <textarea name="deliverables">${p.deliverables.join('\n')}</textarea>
+          <div class="modal-grid">
+            <div><label>参考周期</label><input name="cycle" value="${p.cycle.replace(/"/g, '&quot;')}" /></div>
+            <div><label>合作 / 收费模式</label><input name="pricing" value="${p.pricing.replace(/"/g, '&quot;')}" /></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:8px;">
+            ${!isNew ? `<button type="button" id="btn-del-item" class="btn-danger">删除此产品</button>` : '<span></span>'}
+            <div style="display:flex;gap:8px;">
+              <button type="submit" class="btn-primary">保存修改</button>
+            </div>
+          </div>
+        </form>
+      `;
+
+      document.getElementById('edit-product-form').addEventListener('submit', e => {
+        e.preventDefault();
+        const fd = new FormData(e.target);
+        const updated = {
+          id: p.id || ('prod-' + Date.now()),
+          tier: fd.get('tier'),
+          cat: fd.get('cat'),
+          name: fd.get('name').trim(),
+          tag: fd.get('tag').trim(),
+          summary: fd.get('summary').trim(),
+          audience: fd.get('audience').trim(),
+          pain: fd.get('pain').trim(),
+          deliverables: fd.get('deliverables').split('\n').map(s => s.trim()).filter(Boolean),
+          cycle: fd.get('cycle').trim(),
+          pricing: fd.get('pricing').trim()
+        };
+        if (isNew) {
+          PRODUCTS.unshift(updated);
+        } else {
+          const idx = PRODUCTS.findIndex(x => x.id === p.id);
+          if (idx >= 0) PRODUCTS[idx] = updated;
+        }
+        saveLocal();
+        refreshAll();
+        document.getElementById('detail-modal').classList.add('hidden');
+      });
+
+      const delBtn = document.getElementById('btn-del-item');
+      if (delBtn) {
+        delBtn.addEventListener('click', () => {
+          const idx = PRODUCTS.findIndex(x => x.id === p.id);
+          if (idx >= 0) PRODUCTS.splice(idx, 1);
+          saveLocal();
+          refreshAll();
+          document.getElementById('detail-modal').classList.add('hidden');
+        });
+      }
+    }
+
+    function setEditMode(on) {
+      editMode = on;
+      document.getElementById('admin-bar').classList.toggle('hidden', !on);
+      document.getElementById('toggle-edit-btn').textContent = on ? '⚙ 编辑中' : '⚙ 管理/编辑';
+      document.querySelectorAll('[data-edit]').forEach(el => {
+        el.contentEditable = on ? 'true' : 'false';
+        el.classList.toggle('is-editable', on);
+      });
+      refreshAll();
+    }
+
+    document.getElementById('toggle-edit-btn').addEventListener('click', () => setEditMode(!editMode));
+    document.getElementById('btn-exit-edit').addEventListener('click', () => setEditMode(false));
+    document.getElementById('btn-add-product').addEventListener('click', () => {
+      openEditForm({ id: '', tier: 'tier-2', cat: 'tools', name: '', tag: '新产品', summary: '', audience: '', pain: '', deliverables: [], cycle: '5-10 个工作日', pricing: '标准化报价' }, true);
+      document.getElementById('detail-modal').classList.remove('hidden');
+    });
+    document.getElementById('btn-reset-data').addEventListener('click', () => {
+      if (confirm('确定恢复到初始默认内容吗？（会清除本地暂存的修改）')) {
+        localStorage.removeItem(STORAGE_KEY);
+        localStorage.removeItem(TEXT_STORAGE_KEY);
+        location.reload();
+      }
+    });
+    document.getElementById('btn-export-html').addEventListener('click', () => {
+      const wasEdit = editMode;
+      setEditMode(false);
+      document.getElementById('detail-modal').classList.add('hidden');
+      const rawHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const newProductsLiteral = 'const PRODUCTS = ' + JSON.stringify(PRODUCTS, null, 2) + ';';
+      const updatedHtml = rawHtml.replace(/const PRODUCTS = \[[\s\S]*?\];/, newProductsLiteral);
+      const blob = new Blob([updatedHtml], { type: 'text/html;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = '君宜福方企业_产品生态展示_最新版.html';
+      a.click();
+      URL.revokeObjectURL(a.href);
+      if (wasEdit) setEditMode(true);
+    });
+
+    document.getElementById('modal-close').addEventListener('click', () => document.getElementById('detail-modal').classList.add('hidden'));
+    document.getElementById('detail-modal').addEventListener('click', e => { if (e.target.id === 'detail-modal') document.getElementById('detail-modal').classList.add('hidden'); });
+
+    renderPyramid(); renderLifecycle(); renderCatalog();
+  </script>
+</body>
+</html>
